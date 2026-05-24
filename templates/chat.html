@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Chat Room</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/socket.io/4.0.1/socket.io.js"></script>
+
+</head>
+
+<body>
+
+<div class="chat-wrapper">
+
+    <!-- TOP RIGHT BUTTONS -->
+
+    <div class="top-buttons">
+
+        <button onclick="toggleTheme()">
+            Theme
+        </button>
+
+        <a href="/logout">
+
+            <button class="logout-btn">
+                Logout
+            </button>
+
+        </a>
+
+    </div>
+
+    <!-- CHAT BOX -->
+
+    <div class="chat-box">
+
+        <h1 class="chat-title">
+            Chat Room
+        </h1>
+
+        <!-- ONLINE USERS -->
+
+        <div id="online-users"></div>
+
+        <!-- MESSAGES -->
+
+        <div id="messages"></div>
+
+        <!-- TYPING -->
+
+        <div id="typing-status"></div>
+
+        <!-- INPUT AREA -->
+
+        <div class="chat-input-area">
+
+            <button onclick="addEmoji('😊')">
+                😊
+            </button>
+
+            <button onclick="addEmoji('😂')">
+                😂
+            </button>
+
+            <button onclick="addEmoji('❤️')">
+                ❤️
+            </button>
+
+            <input
+                id="message"
+                type="text"
+                placeholder="Type a message..."
+            >
+
+            <button onclick="sendMessage()">
+                Send
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+
+</html>

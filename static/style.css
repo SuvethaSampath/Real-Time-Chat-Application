@@ -1,0 +1,543 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+
+    height:100vh;
+
+    background:
+    linear-gradient(
+        rgba(0,0,0,0.75),
+        rgba(0,0,0,0.75)
+    ),
+    url("https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=1470&auto=format&fit=crop");
+
+    background-size:cover;
+    background-position:center;
+
+    overflow:hidden;
+}
+
+/* AUTH PAGES */
+
+.auth-container{
+
+    height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+}
+
+.auth-box{
+
+    width:420px;
+
+    padding:50px 40px;
+
+    border-radius:25px;
+
+    backdrop-filter:blur(12px);
+
+    background:rgba(255,255,255,0.08);
+
+    border:1px solid rgba(255,255,255,0.2);
+
+    text-align:center;
+
+    color:white;
+}
+
+/* CHAT ICON */
+
+.chat-icon{
+
+    font-size:60px;
+
+    margin-bottom:20px;
+}
+
+/* TITLES */
+
+.auth-box h1{
+
+    font-size:45px;
+
+    margin-bottom:15px;
+}
+
+.auth-box p{
+
+    color:#d1d5db;
+
+    margin-bottom:40px;
+
+    font-size:18px;
+}
+
+/* INPUTS */
+
+.auth-box input{
+
+    width:100%;
+
+    padding:18px;
+
+    margin-bottom:25px;
+
+    border:none;
+
+    border-radius:12px;
+
+    outline:none;
+
+    font-size:17px;
+
+    background:rgba(255,255,255,0.08);
+
+    color:white;
+
+    border:1px solid rgba(255,255,255,0.15);
+}
+
+.auth-box input::placeholder{
+
+    color:#d1d5db;
+}
+
+/* BUTTON */
+
+.auth-box button{
+
+    width:100%;
+
+    padding:18px;
+
+    border:none;
+
+    border-radius:12px;
+
+    background:linear-gradient(
+        to right,
+        #2563eb,
+        #3b82f6
+    );
+
+    color:white;
+
+    font-size:20px;
+
+    cursor:pointer;
+
+    transition:0.3s;
+}
+
+.auth-box button:hover{
+
+    transform:scale(1.02);
+
+    background:linear-gradient(
+        to right,
+        #1d4ed8,
+        #2563eb
+    );
+}
+
+/* DIVIDER */
+
+.divider{
+
+    margin:30px 0;
+
+    color:#d1d5db;
+
+    position:relative;
+}
+
+.divider::before,
+.divider::after{
+
+    content:"";
+
+    position:absolute;
+
+    top:50%;
+
+    width:40%;
+
+    height:1px;
+
+    background:rgba(255,255,255,0.2);
+}
+
+.divider::before{
+    left:0;
+}
+
+.divider::after{
+    right:0;
+}
+
+/* LINKS */
+
+.bottom-link{
+
+    color:#d1d5db;
+
+    font-size:17px;
+}
+
+.bottom-link a{
+
+    color:#60a5fa;
+
+    text-decoration:none;
+
+    font-weight:bold;
+}
+
+/* CHAT PAGE */
+
+.chat-wrapper{
+
+    height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    position:relative;
+}
+
+.top-buttons{
+
+    position:absolute;
+
+    top:30px;
+
+    right:40px;
+
+    display:flex;
+
+    gap:15px;
+}
+
+.top-buttons button{
+
+    padding:10px 20px;
+
+    border:none;
+
+    border-radius:10px;
+
+    background:#2563eb;
+
+    color:white;
+
+    cursor:pointer;
+
+    font-size:15px;
+}
+
+.chat-box{
+
+    width:700px;
+
+    height:80vh;
+
+    backdrop-filter:blur(12px);
+
+    background:rgba(255,255,255,0.08);
+
+    border-radius:20px;
+
+    border:1px solid rgba(255,255,255,0.2);
+
+    display:flex;
+
+    flex-direction:column;
+
+    padding:20px;
+
+    overflow:hidden;
+}
+
+.chat-title{
+
+    text-align:center;
+
+    color:white;
+
+    margin-bottom:20px;
+}
+
+#online-users{
+
+    text-align:center;
+
+    color:#86efac;
+
+    font-size:18px;
+
+    margin-bottom:20px;
+
+    font-weight:bold;
+}
+
+#messages{
+
+    flex:1;
+
+    overflow-y:auto;
+
+    padding:10px;
+}
+
+.message{
+
+    background:#2563eb;
+
+    color:white;
+
+    padding:12px 15px;
+
+    margin-bottom:15px;
+
+    border-radius:12px;
+
+    width:fit-content;
+
+    max-width:70%;
+}
+
+.time{
+
+    display:block;
+
+    margin-top:5px;
+
+    font-size:12px;
+
+    opacity:0.7;
+
+    text-align:right;
+}
+
+#typing-status{
+
+    color:#93c5fd;
+
+    margin-bottom:10px;
+
+    padding-left:10px;
+
+    font-style:italic;
+}
+
+.chat-input-area{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    gap:10px;
+
+    padding:20px;
+}
+
+.chat-input-area input{
+
+    width:350px;
+
+    padding:15px;
+
+    border:none;
+
+    border-radius:10px;
+
+    outline:none;
+
+    font-size:16px;
+}
+
+.chat-input-area button{
+
+    padding:12px 15px;
+
+    border:none;
+
+    border-radius:10px;
+
+    background:#2563eb;
+
+    color:white;
+
+    cursor:pointer;
+}
+
+/* LIGHT MODE */
+
+.light-mode{
+
+    background:white !important;
+
+    color:black !important;
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+    .auth-box{
+
+        width:90%;
+    }
+
+    .auth-box h1{
+
+        font-size:35px;
+    }
+
+    .chat-box{
+
+        width:95%;
+
+        height:90vh;
+    }
+
+    .chat-input-area{
+
+        flex-wrap:wrap;
+    }
+
+    .chat-input-area input{
+
+        width:100%;
+    }
+}
+/* HOME PAGE */
+
+.home-container{
+
+    height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+}
+
+.home-box{
+
+    width:550px;
+
+    padding:60px 40px;
+
+    text-align:center;
+
+    border-radius:25px;
+
+    backdrop-filter:blur(12px);
+
+    background:rgba(255,255,255,0.08);
+
+    border:1px solid rgba(255,255,255,0.2);
+
+    color:white;
+}
+
+.home-box h1{
+
+    font-size:55px;
+
+    margin-bottom:25px;
+}
+
+.home-box p{
+
+    font-size:22px;
+
+    color:#d1d5db;
+
+    margin-bottom:45px;
+}
+
+/* BUTTONS */
+
+.home-buttons{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:20px;
+
+    align-items:center;
+}
+
+.home-buttons button{
+
+    width:320px;
+
+    padding:18px;
+
+    border:none;
+
+    border-radius:12px;
+
+    background:linear-gradient(
+        to right,
+        #2563eb,
+        #3b82f6
+    );
+
+    color:white;
+
+    font-size:22px;
+
+    cursor:pointer;
+
+    transition:0.3s;
+}
+
+.home-buttons button:hover{
+
+    transform:scale(1.03);
+
+    background:linear-gradient(
+        to right,
+        #1d4ed8,
+        #2563eb
+    );
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+    .home-box{
+
+        width:90%;
+    }
+
+    .home-box h1{
+
+        font-size:38px;
+    }
+
+    .home-buttons button{
+
+        width:100%;
+    }
+}
